@@ -39,3 +39,4 @@ outputs/pr_comment.md
 .pytest_cache/
 .coverage
 htmlcov/
+todo.md
