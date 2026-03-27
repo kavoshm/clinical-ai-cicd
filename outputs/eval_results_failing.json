@@ -1,0 +1,80 @@
+{
+  "run_id": "eval-bad-prompt-regression",
+  "timestamp": "2025-01-22T09:15:00Z",
+  "model": "gpt-4o-mini (simulated)",
+  "rubric_means": {
+    "accuracy": 0.720,
+    "completeness": 0.780,
+    "conciseness": 0.815,
+    "clinical_relevance": 0.750
+  },
+  "overall_score": 0.7663,
+  "note_count": 10,
+  "rubric_scores": {
+    "accuracy": {
+      "mean": 0.720,
+      "per_note": {
+        "note_001": 0.80,
+        "note_002": 0.70,
+        "note_003": 0.82,
+        "note_004": 0.60,
+        "note_005": 0.72,
+        "note_006": 0.68,
+        "note_007": 0.78,
+        "note_008": 0.65,
+        "note_009": 0.82,
+        "note_010": 0.63
+      }
+    },
+    "completeness": {
+      "mean": 0.780,
+      "per_note": {
+        "note_001": 0.82,
+        "note_002": 0.76,
+        "note_003": 0.84,
+        "note_004": 0.70,
+        "note_005": 0.78,
+        "note_006": 0.76,
+        "note_007": 0.82,
+        "note_008": 0.72,
+        "note_009": 0.84,
+        "note_010": 0.76
+      }
+    },
+    "conciseness": {
+      "mean": 0.815,
+      "per_note": {
+        "note_001": 0.84,
+        "note_002": 0.80,
+        "note_003": 0.86,
+        "note_004": 0.75,
+        "note_005": 0.82,
+        "note_006": 0.80,
+        "note_007": 0.84,
+        "note_008": 0.78,
+        "note_009": 0.84,
+        "note_010": 0.82
+      }
+    },
+    "clinical_relevance": {
+      "mean": 0.750,
+      "per_note": {
+        "note_001": 0.82,
+        "note_002": 0.73,
+        "note_003": 0.85,
+        "note_004": 0.65,
+        "note_005": 0.76,
+        "note_006": 0.72,
+        "note_007": 0.80,
+        "note_008": 0.68,
+        "note_009": 0.82,
+        "note_010": 0.67
+      }
+    }
+  },
+  "metadata": {
+    "note_count": 10,
+    "rubrics": ["accuracy", "completeness", "conciseness", "clinical_relevance"],
+    "regression_cause": "Prompt template accidentally reverted to v0 during refactor. Classification prompt lost category-specific instructions, causing misclassifications of Follow-up and Referral notes."
+  }
+}

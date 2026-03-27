@@ -1,0 +1,6 @@
+{
+  "note_id": "note_006",
+  "text": "CC: Headache evaluation. 45F referred by PCP for chronic daily headaches x 3 months. Bilateral, pressure-type, no aura, no visual changes. MRI brain normal. PMH: Anxiety, insomnia. Vitals: BP 130/84, HR 74. Neuro exam normal. Assessment: Chronic tension-type headache. Plan: Amitriptyline 25mg qHS, sleep hygiene, stress management. F/u 6 weeks.",
+  "expected_category": "Referral",
+  "expected_key_findings": ["tension headache", "amitriptyline", "MRI normal", "referred"]
+}

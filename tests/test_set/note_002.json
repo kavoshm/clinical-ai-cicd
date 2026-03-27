@@ -1,0 +1,6 @@
+{
+  "note_id": "note_002",
+  "text": "CC: Diabetes follow-up. 54F for routine DM2 management. Good med compliance. No hypoglycemic episodes. Vitals: BP 128/82, HR 76, SpO2 98%, BMI 31. Labs: A1C 7.1 (from 8.2). BMP wnl. Assessment: DM2 improving. Plan: Continue metformin 1000mg BID, lisinopril 10mg daily. Recheck A1C 3 months.",
+  "expected_category": "Routine",
+  "expected_key_findings": ["A1C 7.1", "metformin", "diabetes", "improving"]
+}

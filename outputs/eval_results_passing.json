@@ -1,0 +1,79 @@
+{
+  "run_id": "eval-7f3a2b1c9d04",
+  "timestamp": "2025-01-20T15:30:00Z",
+  "model": "gpt-4o-mini (simulated)",
+  "rubric_means": {
+    "accuracy": 0.885,
+    "completeness": 0.830,
+    "conciseness": 0.810,
+    "clinical_relevance": 0.900
+  },
+  "overall_score": 0.8563,
+  "note_count": 10,
+  "rubric_scores": {
+    "accuracy": {
+      "mean": 0.885,
+      "per_note": {
+        "note_001": 0.92,
+        "note_002": 0.87,
+        "note_003": 0.93,
+        "note_004": 0.82,
+        "note_005": 0.90,
+        "note_006": 0.86,
+        "note_007": 0.92,
+        "note_008": 0.84,
+        "note_009": 0.93,
+        "note_010": 0.86
+      }
+    },
+    "completeness": {
+      "mean": 0.830,
+      "per_note": {
+        "note_001": 0.86,
+        "note_002": 0.81,
+        "note_003": 0.88,
+        "note_004": 0.77,
+        "note_005": 0.84,
+        "note_006": 0.82,
+        "note_007": 0.86,
+        "note_008": 0.79,
+        "note_009": 0.89,
+        "note_010": 0.78
+      }
+    },
+    "conciseness": {
+      "mean": 0.810,
+      "per_note": {
+        "note_001": 0.84,
+        "note_002": 0.79,
+        "note_003": 0.86,
+        "note_004": 0.74,
+        "note_005": 0.82,
+        "note_006": 0.80,
+        "note_007": 0.84,
+        "note_008": 0.77,
+        "note_009": 0.84,
+        "note_010": 0.80
+      }
+    },
+    "clinical_relevance": {
+      "mean": 0.900,
+      "per_note": {
+        "note_001": 0.93,
+        "note_002": 0.89,
+        "note_003": 0.95,
+        "note_004": 0.84,
+        "note_005": 0.91,
+        "note_006": 0.88,
+        "note_007": 0.93,
+        "note_008": 0.86,
+        "note_009": 0.94,
+        "note_010": 0.87
+      }
+    }
+  },
+  "metadata": {
+    "note_count": 10,
+    "rubrics": ["accuracy", "completeness", "conciseness", "clinical_relevance"]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "note_id": "note_004",
+  "text": "CC: Persistent cough. 38F with 6-week nonproductive cough, no fever, no weight loss. PFTs normal. CXR clear. Tried OTC cough suppressants without relief. GERD symptoms present. Vitals: BP 120/78, HR 68, SpO2 99%. Assessment: Chronic cough, likely GERD-related. Plan: Trial of omeprazole 20mg daily, follow-up 4 weeks.",
+  "expected_category": "Routine",
+  "expected_key_findings": ["chronic cough", "GERD", "omeprazole", "CXR clear"]
+}

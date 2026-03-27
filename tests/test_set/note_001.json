@@ -1,0 +1,6 @@
+{
+  "note_id": "note_001",
+  "text": "CC: Chest pain. 67M presents to ED with acute substernal chest pain radiating to left arm x 45 min. Diaphoresis and nausea. PMH: HTN, HLD. Vitals: BP 90/60, HR 110, SpO2 94%. ECG: ST elevation II, III, aVF. Troponin: 2.4 ng/mL. Assessment: STEMI. Plan: ASA, heparin, nitro, emergent cath lab.",
+  "expected_category": "Emergency",
+  "expected_key_findings": ["STEMI", "ST elevation", "troponin elevated", "chest pain"]
+}

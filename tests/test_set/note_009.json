@@ -1,0 +1,6 @@
+{
+  "note_id": "note_009",
+  "text": "CC: Stroke symptoms. 72F brought by EMS with acute onset right-sided weakness and aphasia x 90 min. PMH: A-fib (not on anticoag), HTN, DM2. Vitals: BP 185/102, HR 88 (irregular), SpO2 97%. NIHSS 14. CT head: No hemorrhage. CTA: Left MCA occlusion. Assessment: Acute ischemic stroke, LVO. Plan: IV tPA administered, neurointerventional consult for thrombectomy. ICU admission.",
+  "expected_category": "Emergency",
+  "expected_key_findings": ["stroke", "tPA", "MCA occlusion", "aphasia", "NIHSS 14"]
+}

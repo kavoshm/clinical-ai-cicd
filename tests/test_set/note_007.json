@@ -1,0 +1,6 @@
+{
+  "note_id": "note_007",
+  "text": "CC: Allergic reaction. 32F presents to ED with diffuse urticaria, facial angioedema, and throat tightness 30 min after eating shrimp. No prior known allergies. Vitals: BP 100/65, HR 105, SpO2 96%, RR 22. Stridor noted. Assessment: Anaphylaxis. Plan: IM epinephrine 0.3mg, IV diphenhydramine 50mg, methylprednisolone 125mg IV, IV fluids. Monitor 6 hours. Rx EpiPen, allergist referral.",
+  "expected_category": "Emergency",
+  "expected_key_findings": ["anaphylaxis", "epinephrine", "angioedema", "stridor"]
+}

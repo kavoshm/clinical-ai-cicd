@@ -1,0 +1,77 @@
+{
+  "baseline_version": "v2",
+  "created_at": "2025-02-01T14:30:00Z",
+  "created_by": "kavosh",
+  "description": "Updated baseline after switching to GPT-4o and improved summarization prompt (summarize_v2). Classification prompt unchanged.",
+  "model": "gpt-4o",
+  "prompt_versions": {
+    "classification": "classify_v1",
+    "summarization": "summarize_v2"
+  },
+  "change_notes": "Upgraded model from gpt-4o-mini to gpt-4o. Refined summarization prompt to include structured output requirements (chief complaint, findings, plan). Accuracy and completeness improved. Conciseness slightly decreased due to more detailed outputs.",
+  "rubric_scores": {
+    "accuracy": {
+      "mean": 0.905,
+      "per_note": {
+        "note_001": 0.94,
+        "note_002": 0.88,
+        "note_003": 0.95,
+        "note_004": 0.85,
+        "note_005": 0.92,
+        "note_006": 0.88,
+        "note_007": 0.94,
+        "note_008": 0.86,
+        "note_009": 0.95,
+        "note_010": 0.88
+      }
+    },
+    "completeness": {
+      "mean": 0.880,
+      "per_note": {
+        "note_001": 0.92,
+        "note_002": 0.86,
+        "note_003": 0.93,
+        "note_004": 0.82,
+        "note_005": 0.90,
+        "note_006": 0.86,
+        "note_007": 0.92,
+        "note_008": 0.84,
+        "note_009": 0.92,
+        "note_010": 0.83
+      }
+    },
+    "conciseness": {
+      "mean": 0.810,
+      "per_note": {
+        "note_001": 0.84,
+        "note_002": 0.79,
+        "note_003": 0.86,
+        "note_004": 0.74,
+        "note_005": 0.82,
+        "note_006": 0.80,
+        "note_007": 0.84,
+        "note_008": 0.76,
+        "note_009": 0.84,
+        "note_010": 0.81
+      }
+    },
+    "clinical_relevance": {
+      "mean": 0.915,
+      "per_note": {
+        "note_001": 0.95,
+        "note_002": 0.90,
+        "note_003": 0.96,
+        "note_004": 0.85,
+        "note_005": 0.92,
+        "note_006": 0.90,
+        "note_007": 0.95,
+        "note_008": 0.88,
+        "note_009": 0.95,
+        "note_010": 0.89
+      }
+    }
+  },
+  "overall_score": 0.878,
+  "note_count": 10,
+  "rubric_count": 4
+}

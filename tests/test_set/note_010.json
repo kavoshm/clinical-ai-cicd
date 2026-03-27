@@ -1,0 +1,6 @@
+{
+  "note_id": "note_010",
+  "text": "CC: Knee pain follow-up. 55F, 6 weeks post total knee replacement. ROM improving: flexion 110 degrees (from 85 at 2 weeks). Minimal swelling. Using cane for ambulation. PT 3x/week. Pain: 3/10 at rest, 5/10 with activity. Vitals: BP 124/78, HR 70. Wound fully healed. Assessment: Expected post-op recovery. Plan: Continue PT, advance weight-bearing, follow-up 3 months. Transition from cane to unassisted walking.",
+  "expected_category": "Follow-up",
+  "expected_key_findings": ["knee replacement", "ROM improving", "PT", "follow-up"]
+}

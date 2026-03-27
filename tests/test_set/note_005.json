@@ -1,0 +1,6 @@
+{
+  "note_id": "note_005",
+  "text": "CC: Laceration repair follow-up. 28M, 7 days after ED visit for 3cm forehead laceration. Sutured with 5-0 nylon. No signs of infection. Wound edges well-approximated. Vitals: BP 122/76, HR 70. Assessment: Healing well. Plan: Remove sutures today, steri-strip, scar care instructions. No follow-up needed unless concerns.",
+  "expected_category": "Follow-up",
+  "expected_key_findings": ["laceration", "suture removal", "healing", "no infection"]
+}

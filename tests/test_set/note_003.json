@@ -1,0 +1,6 @@
+{
+  "note_id": "note_003",
+  "text": "CC: Post-op follow-up. 42M, POD 10 after lap cholecystectomy. Mild incisional tenderness, no fever, tolerating diet. Vitals: BP 118/74, HR 72, SpO2 99%, Temp 98.6F. Incisions clean and dry. Assessment: Uncomplicated recovery. Plan: Remove steri-strips, complete abx course, resume activities. Follow-up PRN.",
+  "expected_category": "Follow-up",
+  "expected_key_findings": ["post-op", "cholecystectomy", "uncomplicated", "healing"]
+}

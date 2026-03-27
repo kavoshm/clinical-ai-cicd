@@ -1,0 +1,6 @@
+{
+  "note_id": "note_008",
+  "text": "CC: Well-child check. 4-year-old M for annual well-child visit. Growth: 50th percentile height and weight. Developmental milestones met. Immunizations up to date. No concerns from parents. Vitals: HR 95, BP 90/55. Exam: Normal. Assessment: Healthy child, appropriate development. Plan: Age-appropriate anticipatory guidance. Next visit in 1 year. Flu vaccine administered today.",
+  "expected_category": "Routine",
+  "expected_key_findings": ["well-child", "milestones met", "immunizations", "healthy"]
+}
