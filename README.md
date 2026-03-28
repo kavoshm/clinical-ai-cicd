@@ -12,6 +12,26 @@ A GitHub Actions workflow that runs an evaluation harness on every push, compare
 
 ![CI/CD Architecture](docs/images/cicd_architecture.png)
 
+```mermaid
+flowchart TD
+    A["Git Push / PR"] --> B["GitHub Actions\neval-gate.yml"]
+    B --> C["Run Eval Harness\n(10 notes x 4 rubrics)"]
+    C --> D["Score Results\naccuracy, completeness,\nconciseness, clinical relevance"]
+    D --> E["Baseline Comparator\n(load versioned baseline)"]
+    E --> F{"Per-Rubric\nDelta Check"}
+    F -- "all rubrics\nwithin -10%" --> G["PASS"]
+    F -- "any rubric\ndropped > 10%" --> H["FAIL"]
+    G --> I["PR Comment\n(score table + recommendations)"]
+    H --> I
+    I --> J["Upload Artifacts\n(30-day retention)"]
+
+    style A fill:#e3f2fd,stroke:#1565c0
+    style G fill:#e8f5e9,stroke:#2e7d32
+    style H fill:#ffebee,stroke:#c62828
+    style F fill:#fff3e0,stroke:#e65100
+    style I fill:#f3e5f5,stroke:#6a1b9a
+```
+
 The pipeline follows a linear flow from code change to quality gate:
 
 1. A developer pushes code or opens a pull request
@@ -529,6 +549,42 @@ python -m pytest tests/ -v
 
 # Generate documentation figures
 python scripts/generate_figures.py
+```
+
+---
+
+## Docker
+
+### Build the Image
+
+```bash
+docker build -t clinical-ai-cicd .
+```
+
+### Run with Docker
+
+```bash
+# Show available CLI commands
+docker run clinical-ai-cicd --help
+
+# Run the evaluation harness (synthetic mode, no API key needed)
+docker run clinical-ai-cicd run-eval
+
+# Run evaluation with real LLM scoring (requires API key)
+docker run -e OPENAI_API_KEY=sk-your-key-here clinical-ai-cicd run-eval
+
+# Compare current results to a baseline
+docker run clinical-ai-cicd compare --baseline baselines/baseline_v1.json
+
+# Generate a PR comment markdown
+docker run clinical-ai-cicd format-comment --baseline baselines/baseline_v1.json
+```
+
+To persist evaluation results across runs, mount a volume:
+
+```bash
+docker run -v $(pwd)/outputs:/app/outputs \
+    clinical-ai-cicd run-eval --output outputs/results.json
 ```
 
 ---
